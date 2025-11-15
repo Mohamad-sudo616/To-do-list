@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> my final project to do list</title>
+    <!-- in the part below i searched for a free icon (the plus , adding task button) to use for my adding task button
+      and i pasted this code frome the website -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="todo-app">
+        <h1>to do projetc</h1>
+        <div class="stat-container">
+            <div class="details">
+                <h3>never back down!</h3>
+                <div class="progressbar">
+                    <div id="progress"></div>
+                </div>
+            </div>
+            <div class="state-number">
+                <p id="numbers">0 /0</p>
+            </div>
+        </div>
+        <form  class="input-area">
+            <input type="text" id="task-input" placeholder="add a new task">
+            <!-- in the part bellow i connected the icon i isntelld to the button-->
+            <button type="submit" id="add-task-btn"><i class="fa-solid fa-square-plus"></i></button>
+        </form>
+        <div class="todo-container">
+            <ul id="list">
+            </ul>
+        </div>
+        </div>
+        
+    </div>
+    
+</body>
+<script src="script.js"></script>
+
+
+</html>
